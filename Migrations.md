@@ -1,0 +1,1 @@
+In the migrations folder we have an example on how the deployment of the contracts will look like, however a lot of inputs like rates and addresses will change.
