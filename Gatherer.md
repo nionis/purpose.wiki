@@ -1,0 +1,1 @@
+Administrators can allow an address to "gather" (mint) UBI.
