@@ -13,8 +13,8 @@ The amount that will be burned is calculated like this:
 * Y = one year in seconds
 * A = amount that will be burned
 
-(B * ((20 * s) / Y)) / 100 = A
+(B * ((2e17 * s) / Y)) / 1e18 = A
 
 Solving for seconds: (used in tests)
 
-(100 * A * Y) / (B * 20) = s
+(1e18 * A * Y) / (B * 2e17) = s
