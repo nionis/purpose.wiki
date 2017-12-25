@@ -1,0 +1,1 @@
+The EVM cannot deal with decimals values, so what I do is do value * 1e18 for precision, why 1e18? because then we can use stuff like (1 ether = 1e18 wei) functionality within EVM, less writing.
