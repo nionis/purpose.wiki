@@ -16,3 +16,8 @@ Deployed in ethereum rinkeby network
 3. enter contract address, and below its abi
 
 Make sure you switch to rinkeby network and not the main network or else u spend real ether!
+
+### Pitfalls
+* [Not checksummed](https://myetherwallet.github.io/knowledge-base/addresses/not-checksummed-shows-when-i-enter-an-address.html)
+`this happens when u enter address in myetherwallet and it contains small case letters
+To fix this I do this: https://www.etherscan.io/address/<contract address>, this then will load a page and on the left u can pick the address with capitals`
