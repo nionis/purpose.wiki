@@ -20,7 +20,7 @@ Make sure you switch to rinkeby network and not the main network or else u spend
 ### Pitfalls
 * [Not checksummed](https://myetherwallet.github.io/knowledge-base/addresses/not-checksummed-shows-when-i-enter-an-address.html)
 > this happens when u enter address in myetherwallet and it contains small case letters
-To fix this I do this: https://www.etherscan.io/address/(contract address), this then will load a page and on the left u can pick the address with capitals
+To fix this I do this: https://www.etherscan.io/address/(contract_address), this then will load a page and on the left u can pick the address with capitals
 
 * Where is abi?
 > here is an [example](https://github.com/nionis/purpose/blob/master/build/contracts/Burner.json), find where is says abi:[...] and copy it, ofcourse on launch we will have nice UI and u wont need to do this manually, however this is how its done
