@@ -3,7 +3,7 @@ Welcome to the purpose wiki!
 ### Contracts
 * [Purpose](https://github.com/nionis/purpose/wiki/Purpose)
 * [Crowdsale](https://github.com/nionis/purpose/wiki/Crowdsale)
-* [Ubi](https://github.com/nionis/purpose/wiki/UBI)
+* [DUBI](https://github.com/nionis/purpose/wiki/DUBI)
 * [Holder](https://github.com/nionis/purpose/wiki/Holder)
 * [Gatherer](https://github.com/nionis/purpose/wiki/Gatherer)
 
