@@ -2,6 +2,6 @@
 * Symbol: PRPS
 * Decimals: 18
 * ERC20
-* totalSupply = minted
+* totalSupply = 0, minted
 * supplier = athene
 * burnable
